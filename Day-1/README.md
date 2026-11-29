@@ -1,4 +1,4 @@
-# Agentic AI – Day 1-2: First LLM Call with LangChain + Groq
+# Agentic AI – Day 1: First LLM Call with LangChain + Groq
 
 **Notebook:** `agenticAI_Day1.ipynb`
 **Case study:** Sweet Crumbs Home Bakery assistant
